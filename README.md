@@ -69,9 +69,9 @@ For saved-fit Pando export use `Rscript src/pando/export_saved_fits.R`; for a se
 
 ## Data availability
 
-Original human brain organoid data: [Zenodo](https://doi.org/10.5281/zenodo.5242913).
+Original human brain organoid data: https://doi.org/10.5281/zenodo.5242913
 
-Prepared-data bundle: [Zenodo](https://zenodo.org/records/24582375).
+Prepared-data bundle: https://zenodo.org/records/24582375
 
 The repository includes tutorials with saved outputs, source code, small inputs, models and figures. Large prepared inputs and two large Pando result files are supplied in `grnm-prepared-data-upload.zip`. The bundle excludes the full original RNA/ATAC objects, original count matrix and fragments. The prepared 33,538-gene SCENIC matrix contains selected cells and is not the original full RNA matrix. The planarian inputs are a separate dataset; their original public source has not been established in the available records.
 
@@ -79,7 +79,7 @@ Planarian checkpoints and selected predictions are under `results/planarian/`; h
 
 ## Downloading and placing large files
 
-Download `grnm-prepared-data-upload.zip` from the prepared-data link above. Extract the ZIP archive and merge its `dataset/` and `results/` directories into the matching directories **at the repository root**, preserving all subdirectories. If extraction creates a top-level `grnm-prepared-data-upload/` folder, use the `dataset/` and `results/` directories inside it.
+Download `grnm-prepared-data-upload.zip` from the prepared-data address above. Extract the ZIP archive and merge its `dataset/` and `results/` directories into the matching directories **at the repository root**, preserving all subdirectories. If extraction creates a top-level `grnm-prepared-data-upload/` folder, use the `dataset/` and `results/` directories inside it.
 
 The extracted files include:
 
